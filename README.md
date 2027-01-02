@@ -1,7 +1,7 @@
 # Appwrite Agent Skills
 
 ![License](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg?style=flat-square)
-![Version](https://img.shields.io/badge/api%20version-2.7.2-blue.svg?style=flat-square)
+![Version](https://img.shields.io/badge/api%20version-2.8.2-blue.svg?style=flat-square)
 [![X Account](https://img.shields.io/badge/follow-%40appwrite-000000?logo=x&style=flat-square)](https://x.com/appwrite)
 [![Discord](https://img.shields.io/discord/564160730845151244?label=discord&style=flat-square)](https://appwrite.io/discord)
 
@@ -49,7 +49,7 @@ If you use Claude Code, Cursor, or Codex, the Appwrite plugin for that tool bund
 | `appwrite-review-status` | Reading Appwrite Review's current tier and open findings on a pull request |
 | `appwrite-review-loop` | Fixing a pull request until Appwrite Review grades it Tier S |
 | `appwrite-review-learn` | Saving a lasting review rule by replying on a finding |
-| `appwrite-review-setup` | Configuring a repository's reviews with `.hansi.json` |
+| `appwrite-review-setup` | Configuring a repository's reviews with `appwrite.review.json` |
 | `appwrite-review-threads` | Keeping agents from resolving review threads Appwrite Review clears itself |
 
 ## Usage

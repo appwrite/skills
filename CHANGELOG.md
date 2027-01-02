@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1
+
+* Updated: the Appwrite Review skills read and write `appwrite.review.json` instead of `.hansi.json`
+
 ## 0.8.0
 
 * Added: Appwrite Zero project setup flow (`npx appwrite-cli@latest zero`) in all ten SDK skills so agents create a project when none is configured instead of asking the user to sign up
